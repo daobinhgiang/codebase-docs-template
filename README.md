@@ -42,6 +42,7 @@ Search for `<` to find every placeholder left to fill.
 | `docs/runbook.md` | How to start, use and recover the running app |
 | `docs/deploy.md` | Hosted copy: services, branches, variables, checks |
 | `docs/decisions/` | One short record per decision, numbered |
+| `LICENSE` | MIT license for the template itself; replace it in your project if needed |
 
 ## Conventions baked in
 
@@ -50,3 +51,7 @@ Search for `<` to find every placeholder left to fill.
 - An agent suggestion is never recorded as a decision until the owner confirms it.
 - Every design choice offers at least two options, ranked on difficulty and scalability in a table.
 - Decided docs keep dated change notes and mark old values as superseded instead of deleting them.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
